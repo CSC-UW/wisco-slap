@@ -8,9 +8,10 @@ from . import scope as scope
 from . import spinelab as spinelab
 from . import util as util
 from . import viz as viz
+from . import whisker_analysis as whisker_analysis
 from .util import validity as validity  # surfaced at top level for convenience
 
 __all__ = [
     "core", "defs", "get", "peri", "util", "scope", "pns", "meta", "validity",
-    "viz", "spinelab",
+    "viz", "spinelab", "whisker_analysis",
 ]
